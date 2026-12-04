@@ -86,8 +86,6 @@
     <Compile Include="ScorePatchManager.cs" />
     <Compile Include="ResultPatches.cs" />
     <Compile Include="JudgePatches.cs" />
-    <Compile Include="JudgeAnalyzer.cs" />
-    <Compile Include="PauseMethodHelper.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
