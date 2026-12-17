@@ -1,3 +1,5 @@
+[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
+
 # ScoreBlacker
 
 Sixtar Gate STARTRAIL 게임용 MelonLoader 모드로, 스코어 시스템을 분석하고 조작하는 도구입니다.
