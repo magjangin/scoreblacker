@@ -1,3 +1,5 @@
+[한국어](../판정조작모드/ARCHITECTURE.md) · [English](../판정조작모드-en/ARCHITECTURE.md) · [日本語](../판정조작모드-ja/ARCHITECTURE.md) · [简体中文](../판정조작모드-zh-CN/ARCHITECTURE.md)
+
 # ScoreBlacker 아키텍처 가이드
 
 ## 프로젝트 아키텍처 개요

@@ -1,3 +1,5 @@
+[한국어](GAME_CODE_ESTIMATION.md) · [English](GAME_CODE_ESTIMATION.en.md) · [日本語](GAME_CODE_ESTIMATION.ja.md) · [简体中文](GAME_CODE_ESTIMATION.zh-CN.md)
+
 # Sixtar Gate STARTRAIL 게임 코드 추정 문서
 
 이 문서는 ScoreBlacker 모드의 리버스 엔지니어링 분석을 바탕으로 추정한 게임 코드 구조입니다.

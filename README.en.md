@@ -1,6 +1,6 @@
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
 
-> This is a translation of the Korean README. Linked documents are written in Korean.
+> This is a translation of the Korean README.
 
 # ScoreBlacker
 
@@ -38,7 +38,7 @@ This mod uses Harmony patches to hook the game's score calculation system, manip
 - **Debug mode**: logs every change in detail for analysis
 - **Development convenience**: quick iterative testing and feature verification
 
-For details, see the [Local Mode guide](판정조작모드/LOCAL_MODE.md).
+For details, see the [Local Mode guide](판정조작모드-en/LOCAL_MODE.md).
 
 ## Project structure
 
@@ -222,7 +222,7 @@ This project was made for educational and research purposes.
 
 For more detailed information about this project, see the following documents:
 
-- **[Local Mode guide](판정조작모드/LOCAL_MODE.md)**: Local Mode setup, usage and how to play offline
-- **[Architecture guide](판정조작모드/ARCHITECTURE.md)**: project structure, data flow, extension points, performance considerations
-- **[Development guide](판정조작모드/DEVELOPMENT.md)**: development environment setup, build process, Harmony patching methodology, debugging techniques
-- **[Game code estimation](판정조작모드/GAME_CODE_ESTIMATION.md)**: reverse engineering analysis of the game code, type structure, method signatures
+- **[Local Mode guide](판정조작모드-en/LOCAL_MODE.md)**: Local Mode setup, usage and how to play offline
+- **[Architecture guide](판정조작모드-en/ARCHITECTURE.md)**: project structure, data flow, extension points, performance considerations
+- **[Development guide](판정조작모드-en/DEVELOPMENT.md)**: development environment setup, build process, Harmony patching methodology, debugging techniques
+- **[Game code estimation](판정조작모드-en/GAME_CODE_ESTIMATION.md)**: reverse engineering analysis of the game code, type structure, method signatures

@@ -1,3 +1,5 @@
+[한국어](../판정조작모드/LOCAL_MODE.md) · [English](../판정조작모드-en/LOCAL_MODE.md) · [日本語](../판정조작모드-ja/LOCAL_MODE.md) · [简体中文](../판정조작모드-zh-CN/LOCAL_MODE.md)
+
 # 로컬 모드 (Local Mode)
 
 ## 개요

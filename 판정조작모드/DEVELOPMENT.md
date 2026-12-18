@@ -1,3 +1,5 @@
+[한국어](../판정조작모드/DEVELOPMENT.md) · [English](../판정조작모드-en/DEVELOPMENT.md) · [日本語](../판정조작모드-ja/DEVELOPMENT.md) · [简体中文](../판정조작모드-zh-CN/DEVELOPMENT.md)
+
 # ScoreBlacker 개발 가이드
 
 ## 개발 환경 설정
